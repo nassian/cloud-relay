@@ -34,6 +34,7 @@ import com.nassian.cloudrelay.domain.SessionState
 import com.nassian.cloudrelay.domain.XboxResolution
 import com.nassian.cloudrelay.ui.home.HomeScreen
 import com.nassian.cloudrelay.ui.home.PrivacyLinkTag
+import com.nassian.cloudrelay.ui.home.SourceLinkTag
 import com.nassian.cloudrelay.ui.session.BrowserSurface
 import com.nassian.cloudrelay.ui.session.PlayerAction
 import com.nassian.cloudrelay.ui.session.PlayerControls
@@ -72,6 +73,32 @@ class ComposeComponentsTest {
             expectedHeight = 48.dp,
         )
         privacy.performClick()
+        compose.runOnIdle {
+            assertEquals(
+                1,
+                opened,
+            )
+        }
+    }
+
+    @Test fun sourceButtonIsTouchSizedAndOpensRepository() {
+        var opened = 0
+        compose.setContent {
+            CloudRelayTheme {
+                HomeScreen(
+                    recent = null,
+                    onServiceSelected = {},
+                    onSourceSelected = { opened++ },
+                )
+            }
+        }
+        val source = compose.onNodeWithTag(
+            testTag = SourceLinkTag,
+        ).performScrollTo().assertHasClickAction()
+        source.assertTouchHeightIsEqualTo(
+            expectedHeight = 48.dp,
+        )
+        source.performClick()
         compose.runOnIdle {
             assertEquals(
                 1,
