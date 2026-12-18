@@ -1,5 +1,2 @@
-Cloud Relay is now open source under the MIT license.
-• New Open source link on the home screen.
-• Frequent players may occasionally be asked to rate the app on Google Play. Your play counters stay on your device.
-• Third-party notices for bundled libraries.
-• Updated privacy policy.
+• A smaller, more efficient app.
+• Clearer crash reports, so problems can be fixed faster.

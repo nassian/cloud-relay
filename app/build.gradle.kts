@@ -57,8 +57,8 @@ android {
         applicationId = "com.nassian.cloudrelay"
         minSdk = 30
         targetSdk = 36
-        versionCode = 7
-        versionName = "0.5.0"
+        versionCode = 8
+        versionName = "0.5.1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     signingConfigs {
@@ -92,6 +92,14 @@ android {
         }
         release {
             isDebuggable = false
+            // R8 shrinks, optimizes and obfuscates the release build. Upload
+            // build/outputs/mapping/release/mapping.txt to Play with each bundle.
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro",
+            )
             resValue("string", "app_name", "Cloud Relay")
             signingConfig = signingConfigs.findByName("release")
         }
