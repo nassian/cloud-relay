@@ -26,4 +26,4 @@ Cloud Relay is experimental. Provider website changes can affect compatibility. 
 Cloud Relay is developed by Nassian. It is not affiliated with or endorsed by Boosteroid, NVIDIA or Microsoft. Provider names and trademarks belong to their respective owners.
 
 Support: nassiandev@gmail.com
-Privacy: https://nassian.github.io/cloud-relay-site/privacy.html
+Privacy: https://nassian.github.io/cloud-relay/privacy.html

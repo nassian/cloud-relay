@@ -31,6 +31,11 @@ than `develop` or `hotfix/*`. Release tags (`v*`) cannot be moved or deleted.
    upload it to Google Play. Optionally publish a GitHub release for the tag with the
    changelog entry.
 
+The website in `store/site` (landing page and privacy policy) is published to
+<https://nassian.github.io/cloud-relay/> by the **Website** workflow whenever a merge
+into `main` changes it. After editing `docs/PRIVACY.md`, run
+`python3 store/render-privacy.py` to regenerate the in-app and website copies.
+
 ## Hotfixes
 
 1. Branch `hotfix/short-name` from `main`, fix, and bump the patch version.

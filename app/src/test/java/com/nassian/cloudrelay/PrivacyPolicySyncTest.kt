@@ -71,7 +71,7 @@ class PrivacyPolicySyncTest {
             newValue = "",
         )
         assertEquals(
-            "store/site/privacy.html is out of date. $FIX, then publish it to the cloud-relay-site repository",
+            "store/site/privacy.html is out of date. $FIX, then merge it to main to publish the website",
             source,
             words(
                 text = main.replace(
