@@ -92,6 +92,14 @@ android {
         }
         release {
             isDebuggable = false
+            // R8 shrinks, optimizes and obfuscates the release build. Upload
+            // build/outputs/mapping/release/mapping.txt to Play with each bundle.
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro",
+            )
             resValue("string", "app_name", "Cloud Relay")
             signingConfig = signingConfigs.findByName("release")
         }
