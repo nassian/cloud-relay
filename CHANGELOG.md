@@ -5,6 +5,8 @@ Notable changes to Cloud Relay. Versions match `versionName` in
 
 ## Unreleased
 
+- Shrink and obfuscate the release build with R8, for a smaller app.
+
 ## 0.5.0 (7) — 2026-12-18
 
 - Open-source link on the home screen, opening the public repository.
