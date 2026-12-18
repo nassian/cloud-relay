@@ -30,12 +30,14 @@ than `develop` or `hotfix/*`. Release tags (`v*`) cannot be moved or deleted.
 4. Build the signed bundle from that tag (see [signing](../signing/README.md)) and
    upload it to Google Play. Optionally publish a GitHub release for the tag with the
    changelog entry.
-5. Upload the R8 mapping file with the bundle. The release build is shrunk and
-   obfuscated, so Play needs `app/build/outputs/mapping/release/mapping.txt` from the
-   same build to deobfuscate crash and ANR stack traces. In Play Console, open the
-   release's app bundle in **App bundle explorer**, then **Downloads** → **Assets** →
-   **ReTrace mapping file**, and upload it. Keep a copy with the tag; a later build
-   produces a different mapping.
+5. Keep the R8 mapping file with the release. The release build is shrunk and
+   obfuscated; the bundle embeds its mapping
+   (`BUNDLE-METADATA/com.android.tools.build.obfuscation/proguard.map`), so Play
+   attaches it automatically and deobfuscates crash and ANR stack traces. Keep a copy
+   of `app/build/outputs/mapping/release/mapping.txt` with the tag for local
+   retracing; a later build produces a different mapping. Upload it by hand (App
+   bundle explorer → Downloads → Assets) only for an APK, or if Play reports a missing
+   deobfuscation file.
 
 The website in `store/site` (landing page and privacy policy) is published to
 <https://nassian.github.io/cloud-relay/> by the **Website** workflow whenever a merge
