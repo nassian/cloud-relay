@@ -6,7 +6,9 @@ import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import com.nassian.cloudrelay.data.UsageStore
 import com.nassian.cloudrelay.ui.home.HomeRoute
+import com.nassian.cloudrelay.ui.review.ReviewPromptController
 import com.nassian.cloudrelay.ui.theme.CloudRelayTheme
 
 class HomeActivity : ComponentActivity() {
@@ -22,6 +24,14 @@ class HomeActivity : ComponentActivity() {
             ),
             navigationBarStyle = SystemBarStyle.dark(
                 scrim = android.graphics.Color.TRANSPARENT,
+            ),
+        )
+        lifecycle.addObserver(
+            observer = ReviewPromptController(
+                activity = this,
+                store = UsageStore(
+                    context = this,
+                ),
             ),
         )
         setContent {

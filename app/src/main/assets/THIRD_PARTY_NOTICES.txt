@@ -28,6 +28,24 @@ SOFTWARE.
 
 ---
 
+Google Play libraries
+
+The following Google libraries are included in the app to show Google Play's
+in-app rating sheet. They are not open source.
+
+- Google Play In-App Review (com.google.android.play:review) and Play Core
+  Common (com.google.android.play:core-common)
+  Copyright Google LLC
+  Play Core Software Development Kit Terms of Service:
+  https://developer.android.com/guide/playcore/license
+- Google Play services Basement and Tasks
+  (com.google.android.gms:play-services-basement, play-services-tasks)
+  Copyright Google LLC
+  Android Software Development Kit License:
+  https://developer.android.com/studio/terms
+
+---
+
 Bundled libraries
 
 The following libraries are included in the app and are licensed under the
@@ -35,8 +53,9 @@ Apache License, Version 2.0 (full text below):
 
 - AndroidX (Activity, Annotation, Arch Core, Autofill, Collection, Compose
   Animation/Foundation/Material/Material 3/Runtime/UI, Concurrent, Core,
-  CustomView, Emoji2, Graphics, Interpolator, Lifecycle, ProfileInstaller,
-  SavedState, Startup, Tracing, VersionedParcelable, WebKit)
+  CustomView, Emoji2, Fragment, Graphics, Interpolator, Lifecycle, Loader,
+  ProfileInstaller, SavedState, Startup, Tracing, VersionedParcelable,
+  ViewPager, WebKit)
   Copyright The Android Open Source Project
 - Kotlin Standard Library and kotlinx.coroutines
   Copyright JetBrains s.r.o. and Kotlin Programming Language contributors
