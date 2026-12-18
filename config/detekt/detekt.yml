@@ -1,0 +1,45 @@
+config:
+  validation: true
+
+complexity:
+  NamedArguments:
+    active: true
+    threshold: 0
+    ignoreArgumentsMatchingNames: false
+  LongParameterList:
+    ignoreDefaultParameters: true
+    ignoreAnnotated: ['Composable']
+  TooManyFunctions:
+    ignoreAnnotatedFunctions: ['Preview']
+
+naming:
+  FunctionNaming:
+    ignoreAnnotated: ['Composable']
+  TopLevelPropertyNaming:
+    constantPattern: '[A-Z][A-Za-z0-9]*'
+
+style:
+  # Early returns keep provider and permission guards readable.
+  ReturnCount:
+    excludeGuardClauses: true
+  MagicNumber:
+    active: false
+  WildcardImport:
+    active: true
+    excludeImports: []
+  UnusedPrivateMember:
+    ignoreAnnotated: ['Preview']
+
+formatting:
+  NoWildcardImports:
+    active: true
+    packagesToUseImportOnDemandProperty: ''
+  FunctionSignature:
+    active: true
+    forceMultilineWhenParameterCountGreaterOrEqualThan: 1
+  TrailingCommaOnCallSite:
+    active: true
+    useTrailingCommaOnCallSite: true
+  TrailingCommaOnDeclarationSite:
+    active: true
+    useTrailingCommaOnDeclarationSite: true

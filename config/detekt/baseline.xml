@@ -1,0 +1,39 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>ComplexCondition:GeForceAuthentication.kt$GeForceAuthentication$fields["grant_type"] != "urn:ietf:params:oauth:grant-type:device_code" || clientId.isBlank() || clientId.length &gt; 256 || deviceCode.isBlank() || deviceCode.length &gt; 4096</ID>
+    <ID>ComplexCondition:SessionController.kt$SessionController$active &amp;&amp; !activity.isDestroyed &amp;&amp; activity.window.decorView.hasWindowFocus() &amp;&amp; signIn == null</ID>
+    <ID>CyclomaticComplexMethod:GeForceAuthentication.kt$GeForceAuthentication$fun attach( web: WebView, onVerification: (Uri) -&gt; Unit, onStatus: (String) -&gt; Unit, isForeground: () -&gt; Boolean = { true }, tokenRequest: (String) -&gt; TokenResponse = ::requestDeviceToken, ): Binding</ID>
+    <ID>CyclomaticComplexMethod:ServiceCard.kt$@Composable fun ServiceCard( service: CloudService, recent: Boolean, wide: Boolean, onClick: () -&gt; Unit, modifier: Modifier = Modifier, )</ID>
+    <ID>CyclomaticComplexMethod:SessionController.kt$SessionController$fun onAction( action: PlayerAction, )</ID>
+    <ID>LargeClass:CloudServicesTest.kt$CloudServicesTest</ID>
+    <ID>LargeClass:SessionController.kt$SessionController : DefaultLifecycleObserverDisplayListener</ID>
+    <ID>LongMethod:CloudServicesTest.kt$CloudServicesTest$@Test fun committedDeviceSessionReopensLibraryAndSettingsOpensGameplay()</ID>
+    <ID>LongMethod:CloudServicesTest.kt$CloudServicesTest$@Test fun deviceAuthorizationPreservesProviderAndStreamingConfiguration()</ID>
+    <ID>LongMethod:CloudServicesTest.kt$CloudServicesTest$@Test fun deviceGrantWaitsInBrowserAndCompletesOnceAfterReturning()</ID>
+    <ID>LongMethod:CloudServicesTest.kt$CloudServicesTest$@Test fun deviceLoginHandsOffOnlyVerificationLinkAndPreservesProviderResponses()</ID>
+    <ID>LongMethod:CloudServicesTest.kt$CloudServicesTest$@Test fun nativeDeviceGrantReturnsPendingThenApprovedToTheProviderForBothTransports()</ID>
+    <ID>LongMethod:CloudServicesTest.kt$CloudServicesTest$private fun checkPlayer( service: CloudService, )</ID>
+    <ID>LongMethod:ControllerRumble.kt$ControllerRumble$@Suppress( "DEPRECATION", ) private fun apply( device: InputDevice, rumble: Rumble, timeoutMs: Long = 5000, ): Boolean</ID>
+    <ID>LongMethod:DesktopPlayerTest.kt$DesktopPlayerTest$@Test fun desktopPageSeesPhysicalPixelsAndReportsDecodedVideo()</ID>
+    <ID>LongMethod:GeForceAuthentication.kt$GeForceAuthentication$fun attach( web: WebView, onVerification: (Uri) -&gt; Unit, onStatus: (String) -&gt; Unit, isForeground: () -&gt; Boolean = { true }, tokenRequest: (String) -&gt; TokenResponse = ::requestDeviceToken, ): Binding</ID>
+    <ID>LongMethod:GeForceAuthentication.kt$GeForceAuthentication$fun deviceAuthorizationConfig( source: String, ): String</ID>
+    <ID>LongMethod:GeForceAuthentication.kt$GeForceAuthentication$fun requestDeviceToken( body: String, ): TokenResponse</ID>
+    <ID>LongMethod:HomeScreen.kt$@Composable fun HomeScreen( recent: CloudService?, onServiceSelected: (CloudService) -&gt; Unit, modifier: Modifier = Modifier, )</ID>
+    <ID>LongMethod:PlayerControls.kt$@Composable private fun PlayerMenuItems( state: SessionUiState, onAction: (PlayerAction) -&gt; Unit, )</ID>
+    <ID>LongMethod:PlayerTest.kt$PlayerTest$@Test fun controlsAndConfigurationChangesKeepTheSameBrowser()</ID>
+    <ID>LongMethod:RefreshRateTest.kt$RefreshRateTest$@Test fun reportsSelectionChangesAndExplicitRefreshOnlyOnStreamPages()</ID>
+    <ID>LongMethod:ResolutionDialog.kt$@Composable fun ResolutionDialog( title: String, choices: List&lt;String&gt;, selected: Int, onSelect: (Int) -&gt; Unit, onDismiss: () -&gt; Unit, onDetails: (() -&gt; Unit)? = null, )</ID>
+    <ID>LongMethod:ServiceCard.kt$@Composable fun ServiceCard( service: CloudService, recent: Boolean, wide: Boolean, onClick: () -&gt; Unit, modifier: Modifier = Modifier, )</ID>
+    <ID>LongMethod:ServiceMark.kt$@Composable fun ServiceMark( service: CloudService, modifier: Modifier = Modifier, )</ID>
+    <ID>LongMethod:SessionController.kt$SessionController$fun onAction( action: PlayerAction, )</ID>
+    <ID>LongMethod:SessionScreen.kt$@Composable fun SessionScreen( state: SessionUiState, session: SessionState, onAction: (PlayerAction) -&gt; Unit, onResolution: (ResolutionChoice) -&gt; Unit, onXboxResolution: (XboxResolution) -&gt; Unit, modifier: Modifier = Modifier, browserContent: @Composable (Modifier) -&gt; Unit, fullscreenContent: ( @Composable (Modifier) -&gt; Unit )? = null, signInContent: ( @Composable (Modifier) -&gt; Unit )? = null, )</ID>
+    <ID>LongMethod:XboxResolutionWebViewTest.kt$XboxResolutionWebViewTest$@Test fun fixedProfilesPatchActualWebViewFetchAndRtcChannels()</ID>
+    <ID>LongMethod:XboxResolutionWebViewTest.kt$XboxResolutionWebViewTest.&lt;no name provided&gt;$override fun shouldInterceptRequest( view: WebView, request: WebResourceRequest, ): WebResourceResponse</ID>
+    <ID>NestedBlockDepth:GeForceAuthentication.kt$GeForceAuthentication$fun requestDeviceToken( body: String, ): TokenResponse</ID>
+    <ID>ReturnCount:ControllerRumble.kt$ControllerRumble$fun receive( json: JSONObject, ): Boolean</ID>
+    <ID>TooManyFunctions:DesktopBrowser.kt$DesktopBrowser</ID>
+    <ID>TooManyFunctions:SessionController.kt$SessionController : DefaultLifecycleObserverDisplayListener</ID>
+  </CurrentIssues>
+</SmellBaseline>

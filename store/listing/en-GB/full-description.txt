@@ -1,0 +1,29 @@
+Your games. Your cloud.
+
+Cloud Relay is an independent Android client for Boosteroid, NVIDIA GeForce NOW and Xbox Cloud Gaming. Choose a service, sign in with your own provider account and open its web player from a native, controller-friendly home screen.
+
+ONE PLACE TO START
+• Open three supported cloud gaming services from a simple service chooser.
+• Return to your recently used service.
+• Use touch, a keyboard or a compatible controller to navigate the native interface.
+• Enjoy layouts that adapt to phones, tablets and landscape screens.
+
+CONTROL YOUR SESSION
+• Choose stream resolution targets for Boosteroid and Xbox Cloud Gaming.
+• Use Automatic, 720p, 1080p or 1080p HQ targets for Xbox. Changes apply to the next stream; your provider determines the resolution actually delivered.
+• Match the display refresh rate to the stream where Android and your device support it.
+• View available stream diagnostics, including received resolution and performance information.
+• Forward supported gamepad rumble effects to compatible Android controller hardware and run a controller rumble test.
+
+YOUR ACCOUNTS, DIRECTLY WITH YOUR PROVIDERS
+Provider sign-in and game streams connect to the provider services. Cloud Relay does not operate a streaming server or include its own advertising, analytics or crash-reporting SDK. Provider websites handle data under their own privacy policies. Provider cookies and local preferences can persist between launches.
+
+BEFORE YOU PLAY
+You need Android 11 or newer, an up-to-date Android System WebView and a suitable internet connection. Bring your own provider accounts, any required subscriptions and games, and a compatible controller where the game requires one. Service availability, stream quality, resolution, refresh rate and rumble depend on your provider, membership, region, network and hardware.
+
+Cloud Relay is experimental. Provider website changes can affect compatibility. It does not include games, subscriptions, provider credentials or a backend relay service. Selecting a resolution target does not guarantee delivery at that resolution.
+
+Cloud Relay is developed by Nassian. It is not affiliated with or endorsed by Boosteroid, NVIDIA or Microsoft. Provider names and trademarks belong to their respective owners.
+
+Support: nassiandev@gmail.com
+Privacy: https://nassian.github.io/cloud-relay-site/privacy.html

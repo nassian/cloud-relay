@@ -1,0 +1,41 @@
+# Android and IDE local state
+.gradle/
+.kotlin/
+.idea/
+local.properties
+**/build/
+*.iml
+
+# Signing material and local configuration
+*.jks
+*.keystore
+!signing/debug.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+signing.properties
+key.properties
+.env
+.env.*
+!.env.example
+
+# Local packages, captures, and diagnostics
+*.apk
+*.aab
+*.apks
+*.xapk
+*.har
+*.hprof
+*.log
+captures/
+screenshots/
+verification/
+.DS_Store
+
+# Private maintainer release and marketing material
+store/ads/
+store/render-ad-assets.swift
+store/release.json
+scripts/release-signed.sh

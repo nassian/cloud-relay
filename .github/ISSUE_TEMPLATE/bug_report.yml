@@ -1,0 +1,44 @@
+name: Bug report
+description: Report reproducible app or provider behavior.
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        For vulnerabilities, read SECURITY.md. Remove account details, tokens,
+        cookies, authorization codes, and private network information from attachments.
+  - type: input
+    id: version
+    attributes:
+      label: App version or commit
+    validations:
+      required: true
+  - type: dropdown
+    id: provider
+    attributes:
+      label: Provider
+      options:
+        - Boosteroid
+        - NVIDIA GeForce NOW
+        - Xbox Cloud Gaming
+        - App or multiple providers
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Device and environment
+      description: Device model, Android version, WebView version, and controller if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include expected behavior and what actually happened.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Sanitized diagnostics
+      description: Optional logs or screenshots. Review all attachments for sensitive data.

@@ -1,0 +1,6 @@
+Initial Google Play release.
+• Native chooser for Boosteroid, GeForce NOW and Xbox Cloud Gaming.
+• Controller navigation, supported rumble forwarding and refresh-rate matching.
+• Stream resolution targets and available session diagnostics.
+• In-app privacy policy.
+Requires your own provider account and any required subscription. Provider and hardware limitations apply.
