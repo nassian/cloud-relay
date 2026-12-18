@@ -5,6 +5,9 @@ Notable changes to Cloud Relay. Versions match `versionName` in
 
 ## Unreleased
 
+## 0.5.0 (7) — 2026-12-18
+
+- Open-source link on the home screen, opening the public repository.
 - Package Apache 2.0 notices for bundled AndroidX and Kotlin libraries.
 - Ask frequent players for a Google Play rating with Google Play's in-app review
   sheet: only for Google Play installs, after at least five player sessions of five

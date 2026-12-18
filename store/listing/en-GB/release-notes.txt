@@ -1,6 +1,5 @@
-Initial Google Play release.
-• Native chooser for Boosteroid, GeForce NOW and Xbox Cloud Gaming.
-• Controller navigation, supported rumble forwarding and refresh-rate matching.
-• Stream resolution targets and available session diagnostics.
-• In-app privacy policy.
-Requires your own provider account and any required subscription. Provider and hardware limitations apply.
+Cloud Relay is now open source under the MIT license.
+• New Open source link on the home screen.
+• Frequent players may occasionally be asked to rate the app on Google Play. Your play counters stay on your device.
+• Third-party notices for bundled libraries.
+• Updated privacy policy.
