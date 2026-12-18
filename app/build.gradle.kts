@@ -57,8 +57,8 @@ android {
         applicationId = "com.nassian.cloudrelay"
         minSdk = 30
         targetSdk = 36
-        versionCode = 6
-        versionName = "0.4.2"
+        versionCode = 7
+        versionName = "0.5.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     signingConfigs {
@@ -113,6 +113,12 @@ dependencies {
     debugImplementation("androidx.compose.ui:ui-test-manifest")
     androidTestImplementation("androidx.compose.ui:ui-test-junit4")
     implementation("androidx.webkit:webkit:1.14.0")
+    // Google Play in-app review (Play Core SDK Terms of Service, not open source).
+    implementation("com.google.android.play:review:2.0.2")
+    constraints {
+        // play-services-basement brings Fragment 1.1.0, which breaks ActivityResult permission requests.
+        implementation("androidx.fragment:fragment:1.8.6")
+    }
     implementation("androidx.lifecycle:lifecycle-viewmodel:2.9.0")
     testImplementation("junit:junit:4.13.2")
     androidTestImplementation("androidx.test.ext:junit:1.3.0")

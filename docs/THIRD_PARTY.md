@@ -34,6 +34,13 @@ notices and the license text are included in `THIRD_PARTY_NOTICES.txt`. JUnit
 dependency, check `./gradlew :app:dependencies --configuration releaseRuntimeClasspath`
 and extend the bundled notice if it brings a new license.
 
+Google Play In-App Review (`com.google.android.play:review`) and its dependencies
+`core-common`, `play-services-basement`, and `play-services-tasks` are also bundled.
+They are proprietary Google libraries, used under the Play Core Software Development
+Kit Terms of Service and the Android Software Development Kit License, and are listed
+separately in the bundled notice. They are only used to show Google Play's rating
+sheet; a build without them would need `ReviewPromptController` removed.
+
 The Gradle wrapper is generated tooling under Apache 2.0; its scripts retain their
 upstream headers. The distribution checksum is pinned and CI validates the wrapper
 JAR against Gradle's published checksums.

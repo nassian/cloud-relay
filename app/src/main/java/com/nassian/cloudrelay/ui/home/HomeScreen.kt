@@ -34,6 +34,7 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
@@ -57,6 +58,7 @@ fun HomeRoute(
     onServiceSelected: (CloudService) -> Unit,
 ) {
     val context = LocalContext.current
+    val uriHandler = LocalUriHandler.current
     val preferences = remember(
         key1 = context,
     ) {
@@ -80,6 +82,14 @@ fun HomeRoute(
     HomeScreen(
         recent = recent,
         onPrivacySelected = { privacyVisible = true },
+        onSourceSelected = {
+            // A device without a browser cannot open the link; there is nothing else to do.
+            runCatching {
+                uriHandler.openUri(
+                    uri = SourceCodeUrl,
+                )
+            }
+        },
         onServiceSelected = {
             preferences.lastService = it
             recent = it
@@ -101,6 +111,7 @@ fun HomeScreen(
     onServiceSelected: (CloudService) -> Unit,
     modifier: Modifier = Modifier,
     onPrivacySelected: () -> Unit = {},
+    onSourceSelected: () -> Unit = {},
 ) {
     BoxWithConstraints(
         modifier = modifier.fillMaxSize().background(
@@ -122,6 +133,7 @@ fun HomeScreen(
             recent = recent,
             onServiceSelected = onServiceSelected,
             onPrivacySelected = onPrivacySelected,
+            onSourceSelected = onSourceSelected,
             wide = maxWidth >= 1000.dp,
         )
     }
@@ -129,6 +141,12 @@ fun HomeScreen(
 
 /** Test tag of the home footer privacy policy button. */
 const val PrivacyLinkTag = "privacy"
+
+/** Test tag of the home footer open-source repository button. */
+const val SourceLinkTag = "source"
+
+/** Public repository opened by the home footer's open-source link. */
+const val SourceCodeUrl = "https://github.com/nassian/cloud-relay"
 
 private val HomeServices = listOf(
     CloudService.GEFORCE_NOW,
@@ -141,6 +159,7 @@ private fun HomeContent(
     recent: CloudService?,
     onServiceSelected: (CloudService) -> Unit,
     onPrivacySelected: () -> Unit,
+    onSourceSelected: () -> Unit,
     wide: Boolean,
 ) {
     Column(
@@ -185,6 +204,7 @@ private fun HomeContent(
         )
         HomeFooter(
             onPrivacySelected = onPrivacySelected,
+            onSourceSelected = onSourceSelected,
         )
     }
 }
@@ -397,6 +417,7 @@ private fun HomeHero(
 @Composable
 private fun HomeFooter(
     onPrivacySelected: () -> Unit,
+    onSourceSelected: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     Row(
@@ -419,19 +440,42 @@ private fun HomeFooter(
             color = RelayMuted,
             fontSize = 11.sp,
         )
-        Text(
-            text = "Privacy",
-            color = RelayGreen,
-            fontSize = 12.sp,
-            modifier = Modifier.testTag(
-                tag = PrivacyLinkTag,
-            ).clickable(
-                role = Role.Button,
-                onClick = onPrivacySelected,
-            ).onControllerClick(
-                onClick = onPrivacySelected,
+        Row(
+            modifier = Modifier.padding(
+                start = 8.dp,
             ),
-        )
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(
+                space = 20.dp,
+            ),
+        ) {
+            Text(
+                text = "Open source",
+                color = RelayGreen,
+                fontSize = 12.sp,
+                modifier = Modifier.testTag(
+                    tag = SourceLinkTag,
+                ).clickable(
+                    role = Role.Button,
+                    onClick = onSourceSelected,
+                ).onControllerClick(
+                    onClick = onSourceSelected,
+                ),
+            )
+            Text(
+                text = "Privacy",
+                color = RelayGreen,
+                fontSize = 12.sp,
+                modifier = Modifier.testTag(
+                    tag = PrivacyLinkTag,
+                ).clickable(
+                    role = Role.Button,
+                    onClick = onPrivacySelected,
+                ).onControllerClick(
+                    onClick = onPrivacySelected,
+                ),
+            )
+        }
     }
 }
 
