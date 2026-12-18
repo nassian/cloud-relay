@@ -6,6 +6,8 @@ import android.view.KeyEvent
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.lifecycle.ViewModelProvider
+import com.nassian.cloudrelay.data.UsageStore
+import com.nassian.cloudrelay.ui.review.SessionUsageTracker
 import com.nassian.cloudrelay.ui.session.SessionController
 import com.nassian.cloudrelay.ui.session.SessionRoute
 import com.nassian.cloudrelay.ui.theme.CloudRelayTheme
@@ -26,6 +28,14 @@ class SessionActivity : ComponentActivity() {
                 owner = this,
             )[SessionViewModel::class.java],
             savedInstanceState = savedInstanceState,
+        )
+        lifecycle.addObserver(
+            observer = SessionUsageTracker(
+                activity = this,
+                store = UsageStore(
+                    context = this,
+                ),
+            ),
         )
         setContent {
             CloudRelayTheme {

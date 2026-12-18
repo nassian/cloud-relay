@@ -6,6 +6,10 @@ Notable changes to Cloud Relay. Versions match `versionName` in
 ## Unreleased
 
 - Package Apache 2.0 notices for bundled AndroidX and Kotlin libraries.
+- Ask frequent players for a Google Play rating with Google Play's in-app review
+  sheet: only for Google Play installs, after at least five player sessions of five
+  minutes or more on three different days, a week or more after the first, at most
+  once every 120 days and three times in total.
 
 ## 0.4.2 (6) — 2026-12-11
 

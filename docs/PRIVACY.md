@@ -1,6 +1,6 @@
 # Cloud Relay privacy policy
 
-Updated 11 December 2026. Cloud Relay is developed by Nassian.
+Updated 18 December 2026. Cloud Relay is developed by Nassian.
 Privacy and support: [nassiandev@gmail.com](mailto:nassiandev@gmail.com).
 
 This policy describes the Cloud Relay Android app. Provider websites and identity
@@ -26,7 +26,10 @@ web client manages its authenticated session storage.
 WebView cookies and site storage, including provider-managed authentication state,
 can persist between launches. Third-party cookies are enabled for provider sign-in.
 Cloud Relay stores the last provider, stream resolution preferences, and
-refresh-rate preference in private Android preferences. Sign out using each
+refresh-rate preference in private Android preferences. It also keeps private
+play counters (how many player sessions longer than five minutes you have had, on
+how many days, and when it last asked for a rating) to decide when to suggest a
+Google Play rating. These counters never leave your device. Sign out using each
 provider's account menu. Android's Clear storage action or uninstalling Cloud
 Relay clears its app-local data; external browser login state is separate.
 Android application backup is disabled.
@@ -61,11 +64,20 @@ account settings or privacy request process to request account and server-side
 data deletion. Contact the developer at nassiandev@gmail.com for questions about
 Cloud Relay's handling of data.
 
+## Google Play ratings
+
+When Cloud Relay is installed from Google Play, it may show Google Play's in-app
+rating sheet after a player session, only to people who have played regularly
+over at least a week, and at most once every four months. Google Play decides
+whether the sheet appears. Your rating and review are sent to and handled by
+Google Play under Google's privacy policy; Cloud Relay does not see them.
+
 ## Provider policies
 
 - Boosteroid: https://boosteroid.com/privacy-policy/
 - NVIDIA: https://www.nvidia.com/en-us/about-nvidia/privacy-policy/
 - Microsoft: https://privacy.microsoft.com/privacystatement
+- Google Play: https://policies.google.com/privacy
 
 Provider features may transmit account identifiers, email, device/browser and
 network information, game activity, purchases, and microphone audio when you
