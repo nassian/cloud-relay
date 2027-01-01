@@ -110,7 +110,7 @@ dependencies {
     detektPlugins("io.gitlab.arturbosch.detekt:detekt-formatting:1.23.8")
     implementation("androidx.activity:activity-compose:1.10.1")
     // Align Compose with the existing Kotlin 2.1 / AGP 8.10 toolchain.
-    val composeBom = platform("androidx.compose:compose-bom:2025.05.01")
+    val composeBom = platform("androidx.compose:compose-bom:2026.12.00")
     implementation(composeBom)
     androidTestImplementation(composeBom)
     implementation("androidx.compose.ui:ui")
@@ -125,7 +125,7 @@ dependencies {
     implementation("com.google.android.play:review:2.0.2")
     constraints {
         // play-services-basement brings Fragment 1.1.0, which breaks ActivityResult permission requests.
-        implementation("androidx.fragment:fragment:1.8.6")
+        implementation("androidx.fragment:fragment:1.9.2")
     }
     implementation("androidx.lifecycle:lifecycle-viewmodel:2.9.0")
     testImplementation("junit:junit:4.13.2")
